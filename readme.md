@@ -20,6 +20,8 @@ raeva sync --frozen  # exits 7
 
 ## Proposed behavior
 
+[Renovate discussion #48965](https://github.com/renovatebot/renovate/discussions/48965) covers the proposed integration.
+
 With the administrator's opt-in, a single update to the existing lock should
 accompany the POM change in the same commit. The lock should reflect both
 modules. To check the expected result locally, run the following.
